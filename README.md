@@ -16,6 +16,7 @@ A menu-driven Java console application for managing student records, marks and r
 | Below 60 | F |
 ## How to Run
 You need JDK 8 or later.
+
 '''bash
 javac Main.java
 java Main
