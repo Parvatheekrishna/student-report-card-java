@@ -49,7 +49,7 @@ class Main {
             System.out.println("A student with ID"+id+"already exists.Student not added.");
             return;
         }
-        String name = readValidated("Enter full name:","[A-Za-z][A-Za-z.'\\-]*","Name must start with a letter and contain only letters,spaces,'.',''' or '-'.");
+        String name = readValidated("Enter full name:","[A-Za-z][A-Za-z .'\\-]*","Name must start with a letter and contain only letters,spaces,'.',''' or '-'.");
         int age = readIntInRange("Enter age:",1,120);
         students.add(new Student(id,name,age));
         System.out.println("student"+id+"added successfully.");
@@ -69,7 +69,7 @@ class Main {
         System.out.println("Adding marks for"+student.getName()+"("+student.getId()+")");
         boolean more = true;
         while(more) {
-            String subject = readValidated("Enter subject name:","[A-Za-z0-9][A-Za-z0-9&.\\-]*","Subjects cannot be empty and may contain letters,digits,spaces,'&','.','-'.");
+            String subject = readValidated("Enter subject name:","[A-Za-z0-9][A-Za-z0-9 &.\\-]*","Subjects cannot be empty and may contain letters,digits,spaces,'&','.','-'.");
             int marks = readIntInRange("Enter marks for"+subject+"(0-100):",0,100);
             student.addSubject(subject,marks);
             System.out.println("Saved"+subject+":"+marks);
